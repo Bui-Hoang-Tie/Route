@@ -1,0 +1,5 @@
+{
+  "name": "Maritime Route Planner",
+  "description": "Plan optimal ship routes from Hai Phong to Cua Lo, calculate ETA, and consult with an AI maritime assistant.",
+  "requestFramePermissions": []
+}
